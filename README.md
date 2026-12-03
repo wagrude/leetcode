@@ -26,6 +26,7 @@
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/wagrude/leetcode/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/wagrude/leetcode/tree/master/1882-process-tasks-using-servers) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/wagrude/leetcode/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
+| [2348-number-of-zero-filled-subarrays](https://github.com/wagrude/leetcode/tree/master/2348-number-of-zero-filled-subarrays) |
 | [2747-count-zero-request-servers](https://github.com/wagrude/leetcode/tree/master/2747-count-zero-request-servers) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/wagrude/leetcode/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/wagrude/leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -205,6 +206,7 @@
 | [0050-powx-n](https://github.com/wagrude/leetcode/tree/master/0050-powx-n) |
 | [1352-product-of-the-last-k-numbers](https://github.com/wagrude/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/wagrude/leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2348-number-of-zero-filled-subarrays](https://github.com/wagrude/leetcode/tree/master/2348-number-of-zero-filled-subarrays) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/wagrude/leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/wagrude/leetcode/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Recursion
