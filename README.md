@@ -10,6 +10,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/wagrude/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0036-valid-sudoku](https://github.com/wagrude/leetcode/tree/master/0036-valid-sudoku) |
 | [0041-first-missing-positive](https://github.com/wagrude/leetcode/tree/master/0041-first-missing-positive) |
+| [0048-rotate-image](https://github.com/wagrude/leetcode/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/wagrude/leetcode/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/wagrude/leetcode/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/wagrude/leetcode/tree/master/0075-sort-colors) |
@@ -202,6 +203,7 @@
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/wagrude/leetcode/tree/master/0036-valid-sudoku) |
+| [0048-rotate-image](https://github.com/wagrude/leetcode/tree/master/0048-rotate-image) |
 | [1267-count-servers-that-communicate](https://github.com/wagrude/leetcode/tree/master/1267-count-servers-that-communicate) |
 ## Bracket Sequences
 |  |
@@ -222,6 +224,7 @@
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/wagrude/leetcode/tree/master/0013-roman-to-integer) |
+| [0048-rotate-image](https://github.com/wagrude/leetcode/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/wagrude/leetcode/tree/master/0050-powx-n) |
 | [1352-product-of-the-last-k-numbers](https://github.com/wagrude/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/wagrude/leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
