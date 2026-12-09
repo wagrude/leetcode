@@ -16,6 +16,7 @@
 | [0078-subsets](https://github.com/wagrude/leetcode/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/wagrude/leetcode/tree/master/0088-merge-sorted-array) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/wagrude/leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0128-longest-consecutive-sequence](https://github.com/wagrude/leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0152-maximum-product-subarray](https://github.com/wagrude/leetcode/tree/master/0152-maximum-product-subarray) |
 | [0229-majority-element-ii](https://github.com/wagrude/leetcode/tree/master/0229-majority-element-ii) |
 | [0334-increasing-triplet-subsequence](https://github.com/wagrude/leetcode/tree/master/0334-increasing-triplet-subsequence) |
@@ -44,6 +45,7 @@
 | [0036-valid-sudoku](https://github.com/wagrude/leetcode/tree/master/0036-valid-sudoku) |
 | [0041-first-missing-positive](https://github.com/wagrude/leetcode/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/wagrude/leetcode/tree/master/0049-group-anagrams) |
+| [0128-longest-consecutive-sequence](https://github.com/wagrude/leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0229-majority-element-ii](https://github.com/wagrude/leetcode/tree/master/0229-majority-element-ii) |
 | [1357-apply-discount-every-n-orders](https://github.com/wagrude/leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [2747-count-zero-request-servers](https://github.com/wagrude/leetcode/tree/master/2747-count-zero-request-servers) |
@@ -190,6 +192,7 @@
 ## Union-Find
 |  |
 | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/wagrude/leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [1267-count-servers-that-communicate](https://github.com/wagrude/leetcode/tree/master/1267-count-servers-that-communicate) |
 ## Matrix
 |  |
