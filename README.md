@@ -30,6 +30,7 @@
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/wagrude/leetcode/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/wagrude/leetcode/tree/master/1882-process-tasks-using-servers) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/wagrude/leetcode/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
+| [1992-find-all-groups-of-farmland](https://github.com/wagrude/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2348-number-of-zero-filled-subarrays](https://github.com/wagrude/leetcode/tree/master/2348-number-of-zero-filled-subarrays) |
 | [2747-count-zero-request-servers](https://github.com/wagrude/leetcode/tree/master/2747-count-zero-request-servers) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/wagrude/leetcode/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
@@ -133,6 +134,7 @@
 | [0530-minimum-absolute-difference-in-bst](https://github.com/wagrude/leetcode/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/wagrude/leetcode/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [1267-count-servers-that-communicate](https://github.com/wagrude/leetcode/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/wagrude/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/wagrude/leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Binary Tree
 |  |
@@ -150,6 +152,7 @@
 | [0530-minimum-absolute-difference-in-bst](https://github.com/wagrude/leetcode/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/wagrude/leetcode/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [1267-count-servers-that-communicate](https://github.com/wagrude/leetcode/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/wagrude/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -215,6 +218,7 @@
 | [0036-valid-sudoku](https://github.com/wagrude/leetcode/tree/master/0036-valid-sudoku) |
 | [0048-rotate-image](https://github.com/wagrude/leetcode/tree/master/0048-rotate-image) |
 | [1267-count-servers-that-communicate](https://github.com/wagrude/leetcode/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/wagrude/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 ## Bracket Sequences
 |  |
 | ------- |
