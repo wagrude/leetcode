@@ -248,6 +248,7 @@
 | [0013-roman-to-integer](https://github.com/wagrude/leetcode/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/wagrude/leetcode/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/wagrude/leetcode/tree/master/0050-powx-n) |
+| [0319-bulb-switcher](https://github.com/wagrude/leetcode/tree/master/0319-bulb-switcher) |
 | [1352-product-of-the-last-k-numbers](https://github.com/wagrude/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/wagrude/leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2348-number-of-zero-filled-subarrays](https://github.com/wagrude/leetcode/tree/master/2348-number-of-zero-filled-subarrays) |
@@ -345,4 +346,8 @@
 |  |
 | ------- |
 | [0334-increasing-triplet-subsequence](https://github.com/wagrude/leetcode/tree/master/0334-increasing-triplet-subsequence) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/wagrude/leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
