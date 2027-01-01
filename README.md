@@ -307,6 +307,7 @@
 |  |
 | ------- |
 | [0162-find-peak-element](https://github.com/wagrude/leetcode/tree/master/0162-find-peak-element) |
+| [0278-first-bad-version](https://github.com/wagrude/leetcode/tree/master/0278-first-bad-version) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/wagrude/leetcode/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/wagrude/leetcode/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [3934-smallest-unique-subarray](https://github.com/wagrude/leetcode/tree/master/3934-smallest-unique-subarray) |
@@ -360,4 +361,8 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/wagrude/leetcode/tree/master/0319-bulb-switcher) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/wagrude/leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
